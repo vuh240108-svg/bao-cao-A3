@@ -1,0 +1,15 @@
+WEBSITE HIẾU SHOP - BẢN THIẾT KẾ MỚI
+
+1. Giải nén file ZIP.
+2. Mở thư mục Hieu_Shop_Moi bằng Visual Studio Code.
+3. Mở file index.html bằng trình duyệt hoặc chọn Open with Live Server.
+4. Sửa nội dung tại index.html, màu sắc tại style.css và menu tại script.js.
+5. Thay địa chỉ, số điện thoại, giờ mở cửa "Đang cập nhật" bằng thông tin thật.
+
+CẤU TRÚC:
+index.html: Nội dung trang web
+style.css: Giao diện
+script.js: Menu điện thoại và năm ở chân trang
+images/: 4 ảnh bạn cung cấp
+
+Không sử dụng thư viện ngoài. Không có thanh toán hay lưu dữ liệu.

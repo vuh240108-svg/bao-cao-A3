@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hiếu Shop | Cửa hàng thời trang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Đầu trang và menu -->
+  <header class="dau-trang">
+    <a class="logo" href="#trang-chu">HIẾU<span>SHOP</span></a>
+    <button id="nut-menu" class="nut-menu" aria-label="Mở menu" aria-expanded="false">☰</button>
+    <nav id="menu">
+      <a href="#trang-chu">Trang chủ</a>
+      <a href="#khong-gian">Không gian</a>
+      <a href="#lien-he">Liên hệ</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Trang chủ: bố cục chữ bên trái, ảnh bên phải -->
+    <section class="mo-dau" id="trang-chu">
+      <div class="loi-chao">
+        <p class="nhan">CỬA HÀNG THỜI TRANG</p>
+        <h1>Phong cách<br>của bạn,<br><em>lựa chọn của bạn.</em></h1>
+        <p>Chào mừng bạn đến với Hiếu Shop. Cùng khám phá không gian mua sắm của cửa hàng qua những hình ảnh thực tế.</p>
+        <a class="nut" href="#khong-gian">Khám phá cửa hàng ↗</a>
+      </div>
+      <img class="anh-chinh" src="images/mat-tien.jpg" alt="Mặt tiền Hiếu Shop">
+    </section>
+
+    <!-- Bộ ảnh thực tế: không giới thiệu từng món quần áo -->
+    <section class="thu-vien" id="khong-gian">
+      <div class="tieu-de"><p class="nhan">GÓC NHÌN HIẾU SHOP</p><h2>Không gian cửa hàng</h2><p>Một vài hình ảnh bên trong cửa hàng.</p></div>
+      <div class="luoi-anh">
+        <figure class="anh-rong"><img src="images/cua-hang-2.jpg" alt="Không gian trưng bày bên trong cửa hàng"><figcaption>Không gian mua sắm</figcaption></figure>
+        <figure><img src="images/cua-hang-1.jpg" alt="Khu vực trưng bày quần áo"><figcaption>Một góc cửa hàng</figcaption></figure>
+        <figure><img src="images/san-pham.jpg" alt="Kệ hàng trong cửa hàng"><figcaption>Khu vực trưng bày</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- Thông tin liên hệ: điền thông tin thật trước khi nộp -->
+    <section class="lien-he" id="lien-he">
+      <div><p class="nhan">GHÉ THĂM CHÚNG TÔI</p><h2>Hẹn gặp bạn<br>tại Hiếu Shop!</h2></div>
+      <div class="thong-tin">
+        <p><strong>Địa chỉ:</strong> Đang cập nhật</p>
+        <p><strong>Điện thoại:</strong> Đang cập nhật</p>
+        <p><strong>Giờ mở cửa:</strong> Đang cập nhật</p>
+        <a href="#trang-chu">↑ Về đầu trang</a>
+      </div>
+    </section>
+  </main>
+  <footer><p>© <span id="nam"></span> HIẾU SHOP</p><p>Website thực hành HTML • CSS • JavaScript</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
